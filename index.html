@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gelirinizi Büyütmenin Sistemi: Ek Gelir, Birikim ve Girişimcilik</title>
+<style>
+:root{--ink:#111418;--paper:#fcfbf8;--green:#0b5d46;--green-soft:#eaf4ef;--gold:#c99a2e;--gold-soft:#fbf5e6;--mute:#66707a;--line:#e4e2dc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 21px/1.8 Georgia,"Iowan Old Style",Palatino,serif;-webkit-font-smoothing:antialiased}
+.sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.top{position:fixed;top:0;left:0;right:0;height:56px;background:rgba(252,251,248,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:10}
+.top b{font:700 18px system-ui,sans-serif;color:var(--green)}
+.top a{font:17px system-ui,sans-serif;color:var(--mute);text-decoration:none}
+.top a:hover{color:var(--ink)}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--green)}
+.wrap{max-width:700px;margin:0 auto;padding:0 24px}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:120px 24px 80px;max-width:700px;margin:0 auto;animation:rise .9s ease both}
+.cover .rule{width:64px;height:3px;background:var(--gold);margin:0 0 32px}
+.cover h1{font:700 64px/1.08 Georgia,serif;margin:0 0 22px;letter-spacing:-.015em}
+.cover .sub{font:24px/1.5 system-ui,sans-serif;color:var(--green);margin:0 0 32px}
+.cover p{margin:0 0 28px;font-size:21px}
+.cover .meta{font:17px system-ui,sans-serif;color:var(--mute);margin:0 0 40px}
+.btn{display:inline-block;align-self:flex-start;background:var(--green);color:#fff;font:600 18px system-ui,sans-serif;padding:14px 26px;border-radius:6px;text-decoration:none}
+.btn:hover{background:#094c39}
+section{padding:96px 0 8px;border-top:1px solid var(--line);margin-top:72px}
+section:first-of-type{border-top:0;margin-top:0}
+.chap{font:600 17px system-ui,sans-serif;color:var(--green);margin:0 0 10px}
+h2{font:700 44px/1.18 Georgia,serif;margin:0 0 28px;letter-spacing:-.01em}
+h3{font:700 26px/1.35 Georgia,serif;margin:44px 0 12px}
+p{margin:0 0 1.25em}
+.hook{font:italic 400 25px/1.5 Georgia,serif;color:var(--ink);border-left:3px solid var(--gold);padding:4px 0 4px 22px;margin:0 0 36px}
+.drop::first-letter{float:left;font:700 4.2em/.82 Georgia,serif;color:var(--green);margin:.08em .12em 0 0}
+.hl,.warn{font:19px/1.7 system-ui,sans-serif;padding:20px 24px;border-radius:0 6px 6px 0;margin:36px 0}
+.hl{background:var(--green-soft);border-left:3px solid var(--green)}
+.hl strong{color:var(--green)}
+.warn{background:var(--gold-soft);border-left:3px solid var(--gold)}
+.warn strong{color:#7a5a12}
+.next{display:inline-block;margin-top:24px;font:600 18px system-ui,sans-serif;color:var(--green);text-decoration:none;border-bottom:1px solid currentColor}
+.calc{background:#fff;border:1px solid var(--line);border-radius:10px;padding:30px;margin:36px 0 20px}
+.calc label{display:block;font:18px system-ui,sans-serif;color:var(--mute);margin-bottom:22px}
+.calc label b{color:var(--ink);font-weight:600;float:right}
+input[type=range]{width:100%;accent-color:var(--green);margin-top:10px}
+#out{font-size:22px;margin:10px 0 0;color:var(--ink)}
+.steps{list-style:none;padding:0;margin:36px 0}
+.steps li{position:relative;padding:0 0 34px 60px}
+.steps li::before{content:counter(s);counter-increment:s;position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:700 18px system-ui,sans-serif}
+.steps{counter-reset:s}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:18px;top:42px;bottom:0;width:2px;background:var(--line)}
+.steps h4{margin:4px 0 8px;font:700 24px Georgia,serif}
+.steps p{margin:0}
+ul.plain{padding-left:1.2em;margin:0 0 1.25em}
+ul.plain li{margin-bottom:.5em}
+.quote{font:400 1.45rem/1.5 Georgia,serif;text-align:center;padding:40px 10px;margin:48px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.end{padding:96px 0 72px;text-align:left}
+.end h2{margin-bottom:24px}
+footer{max-width:700px;margin:0 auto;padding:40px 24px 72px;border-top:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (max-width:640px){
+ .cover h1{font-size:46px}
+ h2{font-size:36px}
+ body{font-size:20px}
+ .top a{display:none}
+ .wrap,footer{padding-left:20px;padding-right:20px}
+ .cover{padding:110px 20px 64px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+footer h3{font:700 24px Georgia,serif;color:var(--ink);margin:0 0 10px}
+footer h3:not(:first-child){margin-top:36px}
+footer p{font:18px/1.75 system-ui,sans-serif;color:#3d4853;margin:0}
+</style>
+</head>
+<body>
+<header class="top sans">
+ <b>Gelirinizi Büyütmek</b>
+ <a href="#gelir-tasarimi">Okumaya devam et</a>
+ <div id="bar"></div>
+</header>
+
+<div class="cover">
+ <div class="rule"></div>
+ <h1>Gelirinizi büyütmenin sistemi</h1>
+ <p class="sub">Ek gelir üretmek, birikimi çalıştırmak ve kendi işinizi kurmak için uygulamalı bir kitap</p>
+ <p>Çoğu insan daha fazla kazanmak ister, ama gelirini artıran bir sistem kurmaz. Bu kitapta; ek gelir kanallarını nasıl seçeceğinizi, teklifinizi nasıl fiyatlandıracağınızı, kazancınızı nasıl koruyup büyüteceğinizi ve 90 günde ilk sonuçlarınızı nasıl alacağınızı adım adım anlatıyorum.</p>
+ <p class="meta">Okuma süresi yaklaşık 35 dakika · 8 bölüm · Uygulamalı</p>
+ <a class="btn" href="#gelir-tasarimi">Okumaya başla</a>
+</div>
+
+<main class="wrap">
+
+<section id="gelir-tasarimi">
+ <p class="chap">Bölüm 1</p>
+ <h2>Gelir bir tavan değil, bir tasarımdır</h2>
+ <p class="hook">İki kişi aynı maaşla işe başlar. Beş yıl sonra biri gelirini iki katına çıkarmış, diğeri hâlâ aynı yerde. Aradaki fark yetenekte değil, gelirini nasıl kurguladığındadır.</p>
+ <p class="drop">Gelir genelde üç kaynaktan gelir. Birincisi emek geliridir: maaşınız ya da saat başına ücretiniz. Güvenlidir ama bir tavanı vardır, çünkü gün 24 saatle sınırlıdır. İkincisi hizmet geliridir: becerinizi bir müşteriye satarsınız. Çeviri, muhasebe desteği, sosyal medya yönetimi, veri temizleme bunlara örnektir. Üçüncüsü varlık geliridir: bir kez hazırladığınız bir ürünün, bir sistemin ya da birikmiş sermayenin tekrar tekrar kazanç üretmesidir.</p>
+ <p>Hedef, emek gelirinden hizmet ve varlık gelirine kademeli geçiştir. Bunu bir gecede yapmanız gerekmez. İlk adım yeterlidir: mevcut gelirinizin yüzde on kadarını üretecek ikinci bir kanal kurmak. Bu küçük gibi görünen kanal, sizi ilk kez kendi pazarınızla tanıştırır.</p>
+ <p>Gelir tasarımında sormanız gereken soru şudur: Bu ay yaptığım işin hangi kısmı, ben çalışmadığımda da para üretebilir?</p>
+ <div class="hl"><strong>Hemen uygula:</strong> Son üç ayın gelir kalemlerini yazın ve her birini emek, hizmet ya da varlık olarak etiketleyin. Hiçbir kalem varlık geliri değilse, bu kitabın geri kalanı tam size göre.</div>
+ <a class="next" href="#beceri">Sonraki bölüm: Becerinizi paraya çevirmek</a>
+</section>
+
+<section id="beceri">
+ <p class="chap">Bölüm 2</p>
+ <h2>Becerinizi paraya çevirmek</h2>
+ <p class="hook">Müşteriler sizin ne kadar çalıştığınızı değil, hangi sorunu çözdüğünüzü satın alır.</p>
+ <p>Önce kendi envanterinizi çıkarın. Son beş yılda hangi işleri arkadaşlarınıza ya da iş arkadaşlarınıza kolayca yaptığınızı, hangi konularda sık sık danışıldığınızı ve hangi araçlarda ustalaştığınızı yazın. Kimse sizi büyük bir uzman olarak görmüyor olabilir, ama bir alanda başkalarının zorlandığı bir işi rahatça yapıyor olabilirsiniz. Bu boşluk, para kazanmanın başlangıç noktasıdır.</p>
+ <p>Sonra bu beceriyi bir teklif cümlesine çevirin. Şu kalıp işe yarar: "Ben, [kime] için, [hangi sorunu] [hangi sonuçla] çözüyorum." Örneğin "Küçük işletmelere, müşteri tahsilatlarını düzenleyerek nakit akışlarını rahatlatıyorum" cümlesi, "muhasebe hizmeti veriyorum" cümlesinden çok daha fazla ilgi çeker. Çünkü ilki bir sonuç vaat eder, ikincisi yalnızca bir kutu tanımlar.</p>
+ <h3>Saat yerine değer üzerinden fiyatlayın</h3>
+ <p>Saatlik ücret, işin değerini gizler. Bir iş sizin için yarım saat sürüyorsa ama müşteriye ayda on bin liralık bir kazanç ya da tasarruf getiriyorsa, fiyatınız bu değere göre belirlenmelidir. İlk işlerde fiyatı biraz düşük tutmak kabul edilebilir, ancak sonuç kanıtlarını toplamak için bunu bilinçli bir yatırım olarak görün ve referans isteyin.</p>
+ <p>İlk üç müşteri genellikle en zor olanıdır. Bu yüzden ilk dönemde yeni müşteri aramaktan çok, mevcut ağınızdaki insanlara ulaşmaya ve yapılan işin sonucunu somut olarak göstermeye öncelik verin.</p>
+ <div class="hl"><strong>Hemen uygula:</strong> Becerinizi tek cümlelik teklif olarak yazın ve tanıdığınız üç kişiye gönderip "Bu bana ne ifade ediyor?" diye sorun. Verdikleri cevap, teklifinizin ne kadar net olduğunu gösterir.</div>
+ <a class="next" href="#dijital">Sonraki bölüm: Bir kez yapın, defalarca satın</a>
+</section>
+
+<section id="dijital">
+ <p class="chap">Bölüm 3</p>
+ <h2>Bir kez yapın, defalarca satın</h2>
+ <p class="hook">Bir kez hazırladığınız bir şablon, yüzlerce kişinin işini kolaylaştırabilir. Dijital ürünün asıl gücü de budur: zamanınız bir kez harcanır, değeri tekrar tekrar kullanılır.</p>
+ <p>Dijital ürün, bilginizin ya da işinizin tekrar kullanılabilir hâlini paketlemektir. Yaygın örnekler arasında bütçe ve takip şablonları, CV ve başvuru dosyaları, kısa rehberler, adım adım eğitim serileri ve belirli bir konuda hazır metin kütüphaneleri bulunur. Bu ürünlerin ortak noktası, belirli bir sorunu hızlıca çözmeleri ve fiyatlarının kişiye makul gelmesidir.</p>
+ <h3>Gelir neden yavaş başlar?</h3>
+ <p>Dürüst olmak gerekirse, dijital ürünlerin ilk aylardaki geliri çoğu zaman düşüktür. Satış için bir kitleye ihtiyaç vardır: düzenli paylaşım yapan bir hesap, bir e-posta listesi ya da güvendiğiniz bir topluluk. Bu kitle birkaç ayda oluşur. Bu yüzden ürün geliştirmeye başlamadan önce ilgilenen insanları toplamaya başlamak, ürünün kendisi kadar önemlidir.</p>
+ <h3>Önce talebi test edin</h3>
+ <p>Ürünü tam hazır olmadan tanıtın. Bir sayfalık bir açıklama yazın, ürünün ne işe yaradığını ve kime hitap ettiğini anlatın, ilk on kişiye erken erişim ya da ön sipariş teklif edin. Yeterli ilgi görmezseniz ürünü büyütmeden önce sorunu yeniden tanımlayın. Ürünün değil, sorunun yanlış olduğunu öğrenmek çok daha ucuza gelir.</p>
+ <div class="warn"><strong>Dikkat:</strong> "Ay sonunda pasif gelir" vaat eden hazır sistemler çoğu zaman bir ürünü değil, bir satış kurgusunu satar. Önce kendi bilginizle başlayın, paketleyin ve gerçek bir müşteriyle test edin. Sonuç, reklamın vaat ettiğinden genellikle daha yavaş ve daha kişisel gelir.</div>
+ <a class="next" href="#koruma">Sonraki bölüm: Kazandığınızı tutmanın yolu</a>
+</section>
+
+<section id="koruma">
+ <p class="chap">Bölüm 4</p>
+ <h2>Kazandığınızı tutmanın yolu</h2>
+ <p class="hook">Gelir artıyor ama birikim artmıyorsa, sorun kazançta değil, akışta olabilir.</p>
+ <p>Her ek geliri ayrı bir hesapta karşılayın. Ek kazancı ana harcama düzeninize karıştırmak, en yaygın sızıntıdır. Sonra kendinize bir ödeme kuralı koyun: gelir geldiği gün önceden belirlenmiş bir oran otomatik olarak birikim ya da yatırım hesabına aktarılsın. Oran küçük başlayabilir. Önemli olan, bunun istisnasız olmasıdır.</p>
+ <p>Vergi konusunu da erken netleştirin. Serbest çalışmada ve ticari gelirde yükümlülükler, işin türüne ve yapısına göre değişir. Gelir büyümeden önce bir mali müşavirle bir kez görüşmek, ileride yaşanabilecek ciddi sorunları önler. Bu görüşmeyi bir maliyet değil, işinizi sigortalama olarak düşünün.</p>
+ <p>Nakit akışını haftalık olarak kontrol edin: gelen para, bekleyen tahsilatlar ve yaklaşan giderler. Kâr defterde görünebilir, ama ay sonunda hesapta nakit yoksa, işiniz hâlâ kırılgandır.</p>
+ <div class="hl"><strong>Hemen uygula:</strong> Mevcut hesabınızda ayrı bir bölüm açın ya da yeni bir hesap oluşturun. İlk ek gelirinizin bir oranını bu bölüme otomatik aktaracak bir talimat verin.</div>
+ <a class="next" href="#birikim">Sonraki bölüm: Birikimi çalıştırmak</a>
+</section>
+
+<section id="birikim">
+ <p class="chap">Bölüm 5</p>
+ <h2>Birikimi çalıştırmak: Bileşik etkinin gücü</h2>
+ <p class="hook">Bugün ayırdığınız küçük bir tutar, doğru kurgulandığında yıllar içinde ciddi bir sermayeye dönüşebilir. Fark yaratan şey tutar değil, süre ve istikrardır.</p>
+ <p>Bileşik getiri, kazancın kendi kazancını üretmesidir. Getiri birikimin üzerine eklendikçe, sonraki getiriler daha büyük bir tabanda hesaplanır. Bu yüzden erken başlamak, sonradan çok daha yüksek tutarlarla başlamaktan çoğu zaman daha güçlüdür. Etkisi ilk yıllarda sessiz kalır, sonra hızla büyür.</p>
+ <p>Aşağıdaki hesaplayıcıyla farklı senaryoları deneyin. Sonuçlar yalnızca bir örnektir; gerçek getiriler dalgalanır ve garanti edilmez.</p>
+ <div class="calc">
+  <label>Aylık ekleme <b id="mv"></b><input type="range" id="mo" min="0" max="50000" step="500" value="3000"></label>
+  <label>Süre <b id="yv"></b><input type="range" id="yr" min="1" max="40" step="1" value="15"></label>
+  <label>Yıllık getiri oranı (örnek) <b id="rv"></b><input type="range" id="rt" min="0" max="30" step="0.5" value="10"></label>
+  <p id="out"></p>
+ </div>
+ <p>Yatırımda üç ilke işinize yarar. Birincisi, riskinizi tek bir varlığa bağlamamaktır. İkincisi, enflasyonun paranızı zamanla eritebileceğini hesaba katmaktır; yani getirinin enflasyonun üzerinde olup olmadığına bakmak gerekir. Üçüncüsü, aracı vadenize uygun seçmektir. Kısa vadeli ihtiyacın para, uzun vadeli birikimle aynı yerde tutulmamalıdır.</p>
+ <div class="warn"><strong>Dikkat:</strong> Garanti edilmiş yüksek getiri vaat eden her teklifi önce bir soru işareti olarak görün. Getiri ile risk genellikle birlikte gelir. Yatırım kararlarından önce lisanslı bir kurumdan ya da uzmandan bilgi alın.</div>
+ <a class="next" href="#girisim">Sonraki bölüm: Girişimci gibi düşünmek</a>
+</section>
+
+<section id="girisim">
+ <p class="chap">Bölüm 6</p>
+ <h2>Girişimci gibi düşünmek: Küçük başla, hızlı öğren</h2>
+ <p class="hook">Birçok büyük işletme küçük bir denemeyle başladı. Asıl belirleyici olan, ilk denemenin ne kadar hızlı ve ucuz yapıldığıdır.</p>
+ <p>Fikir çoğu zaman bir sorundan doğar. İnsanların düzenli olarak yaşadığı, zaman ya da para kaybettirdiği bir durum en iyi kaynaktır. Bu sorunu bulduğunuzda, hedef kitlenizle en az yirmi görüşme yapın ve çözüme para ödeyip ödemeyeceklerini sorun. Ne düşündüklerini sormak yerine, ne yaptıklarını ve ne için ödediklerini öğrenin.</p>
+ <h3>Minimum uygulanabilir çözüm</h3>
+ <p>Sorunu çözen en sade versiyonu hazırlayın. Bir web sitesi yerine bir form, bir tablo ya da manuel bir hizmet yeterli olabilir. Sistemi otomatikleştirmeden önce insanların gerçekten ödeyip ödemediğini görün. Bir ürünün yüz ödeme yapan müşterisi, on bin beğenisinden daha değerlidir.</p>
+ <h3>Kâr ile nakit arasındaki fark</h3>
+ <p>Müşteriler ödemeyi geciktirebilir, giderler ise önce gelir. Bu yüzden ilk işlerde kısmi ön ödeme almayı deneyin. Küçük işletmelerin çoğu kâr ederken batar, çünkü tahsilat takvimini yönetmez. Haftalık nakit takibi bu riski büyük ölçüde azaltır.</p>
+ <h3>Hukuki yapıyı erken seçin</h3>
+ <p>Şahıs olarak mı çalışacaksınız, yoksa bir şirket mi kuracaksınız? Bu tercih vergiyi, sorumluluğu ve resmi süreçleri etkiler. Ölçeğe ve gelir beklentinize göre değişen bu kararı bir mali müşavir ya da hukukçuyla netleştirmeniz önerilir.</p>
+ <div class="hl"><strong>Hemen uygula:</strong> Sorununuzu tek cümleyle yazın: "Şu kişiler, şu nedenle, şu sonucu istiyor." Cümleyi üç kişiye okuyun ve doğru bulup bulmadıklarını sorun.</div>
+ <a class="next" href="#odak">Sonraki bölüm: Kazancı büyüten disiplin</a>
+</section>
+
+<section id="odak">
+ <p class="chap">Bölüm 7</p>
+ <h2>Kazancı büyüten disiplin</h2>
+ <p class="hook">Gelir hedefini yakalayamayan çoğu kişi yetenek eksikliğinden değil, dağınıklıktan kaybeder.</p>
+ <p>Her hafta tek bir gelir hedefi belirleyin: üç yeni görüşme, iki teklif, bir ürün sayfası. Haftanızı bu hedeflerle planlayın; geri kalan işler ikinci plandır. Ölçmediğiniz şeyi geliştiremezsiniz. Bu yüzden her hafta üç rakam tutun: yapılan görüşme, gönderilen teklif ve kazanılan gelir.</p>
+ <p>Zihniyet de burada devreye girer. Bir teklif reddedildiğinde "bugün şanssızdım" demek yerine "bu teklifte neyi değiştirebilirim?" diye sorun. Bu soru reddi bir veriye dönüştürür ve bir sonraki teklifi daha güçlü yapar. Yavaş ilerleyen işlerde motivasyonu da bu küçük kazanımlar taşır.</p>
+ <p>Dinlenmeyi de plana ekleyin. Tükenmiş bir zihin iyi bir teklif yazamaz. Haftada bir günü tamamen gelirle ilgisiz geçirmek, uzun vadede verimi artırır ve kararlarınızı daha sağlam hale getirir.</p>
+ <p class="quote">Büyümek, her gün biraz daha iyi karar vermektir.</p>
+ <a class="next" href="#plan">Sonraki bölüm: 90 günde ilk gelir hatları</a>
+</section>
+
+<section id="plan">
+ <p class="chap">Bölüm 8</p>
+ <h2>90 günde ilk gelir hatlarınız</h2>
+ <p class="hook">Bu kitabın son bölümünde, ilk üç ayınızı tek bir planla netleştirebilirsiniz.</p>
+ <p>Hizmet satışında ilk ek gelir bazen ilk otuz gün içinde gelebilir. Dijital ürün ve birikim gibi kanallarda ise süre genellikle daha uzundur. Bu nedenle planı kanala göre değil, kendi ilerlemenize göre takip edin. Aşağıdaki üç aşama, her kanalda aynı sırayla işler.</p>
+ <ol class="steps">
+  <li>
+   <h4>1. ay: Temel</h4>
+   <p>Becerinizi teklif cümlesine çevirin, gelir için ayrı bir hesap açın ve haftalık üç ölçüyü başlatın. Yirmi kişiyle sorun görüşmesi yapın ve bulduğunuz sorunu yazın.</p>
+  </li>
+  <li>
+   <h4>2. ay: Denemeler</h4>
+   <p>İlk hizmet teklifinizi üç potansiyel müşteriye gönderin. Dijital bir ürün düşünüyorsanız bir sayfalık taslağı hazırlayın ve on kişiye erken erişim teklif edin. Her denemeden sonra ne öğrendiğinizi tek cümleyle not edin.</p>
+  </li>
+  <li>
+   <h4>3. ay: Büyüme</h4>
+   <p>En iyi çalışan kanala odaklanın ve diğerlerini bir kenara bırakın. Birikim oranınızı gelirinizin artışına göre güncelleyin. Vergi ve yapı kararınızı bir uzmanla netleştirin ve sonraki çeyreğin hedefini belirleyin.</p>
+  </li>
+ </ol>
+ <p>Bu üç ay sonunda elinizde bir teklif, düzenli bir birikim alışkanlığı ve test edilmiş en az bir gelir kanalı olacak. Tam bir gelir sistemi değil, ama bir sistemin temeli.</p>
+</section>
+
+<section class="end" id="son">
+ <p class="chap">Son söz</p>
+ <h2>Bu bir fikir değil, bir sistem</h2>
+ <p>Bu kitapta size tek bir sihirli yöntem sunmadım. Gelir tasarımı, becerinizin paraya dönüşmesi, dijital ürün denemeleri, nakit disiplini, birikim ve girişimci deneme sırası birbirine bağlı parçalar. Sistem ancak uygulandığında çalışır.</p>
+ <p>Bugün yapabileceğiniz tek şey, becerinizi bir cümleye dökmek olabilir. Bunu yaptığınızda, gelirinizi büyütmek için kişisel bir planınız başlamış olur.</p>
+</section>
+
+</main>
+
+<footer id="yasal">
+<h3>Gizlilik politikası</h3>
+<p>Bu sayfa kişisel veri toplamaz; çerez ya da izleme aracı kullanmaz. Hesaplayıcı yalnızca tarayıcınızda çalışır ve girdiğiniz değerler hiçbir yere gönderilmez. Sayfaya form, e-posta listesi ya da analiz aracı eklenirse bu bölüm o duruma göre güncellenmelidir.</p>
+<h3>Sorumluluk reddi</h3>
+<p>Bu içerik genel bilgilendirme amaçlıdır; yatırım, vergi veya hukuki tavsiye niteliği taşımaz. Gelir ve getiri sonuçları kişiye, piyasa koşullarına ve uygulamaya göre değişir. Garantili kazanç vaat edilmez. Önemli finansal kararlardan önce bir uzmana danışmanız önerilir.</p>
+<h3>Telif</h3>
+<p>© 2026. Tüm hakları saklıdır. Metnin izinsiz çoğaltılması ve yeniden yayımlanması yasaktır.</p>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+const f = v => Math.round(v).toLocaleString('tr-TR') + ' ₺';
+
+function calc(){
+  const m = +$('mo').value, n = +$('yr').value, rate = +$('rt').value;
+  const mo = rate / 1200;
+  let b = 0;
+  for (let i = 0; i < n * 12; i++) b = b * (1 + mo) + m;
+  const put = m * n * 12;
+  $('mv').textContent = f(m) + ' / ay';
+  $('yv').textContent = n + ' yıl';
+  $('rv').textContent = '%' + rate;
+  $('out').textContent = `Ayda ${f(m)} ekleyip ${n} yıl boyunca yıllık %${rate} örnek getiri elde ederseniz, tahmini toplam birikim yaklaşık ${f(b)} olur. Bunun ${f(put)} kadarı katkınız, ${f(b - put)} kadarı ise getiridir.`;
+}
+['mo','yr','rt'].forEach(id => $(id).addEventListener('input', calc));
+calc();
+
+const bar = $('bar');
+addEventListener('scroll', () => {
+  const d = document.documentElement;
+  bar.style.width = (d.scrollTop / (d.scrollHeight - d.clientHeight) * 100) + '%';
+}, { passive: true });
+</script>
+</body>
+</html>
